@@ -1,0 +1,30 @@
+@{
+    ViewData["Title"] = "Resultados de la Importación";
+    Layout = "_AdminLayout";
+}
+
+<h1>Resultados de la Importación</h1>
+
+@if (ViewBag.ErrorLog != null && ViewBag.ErrorLog.Count > 0)
+{
+    <div class="alert alert-warning" role="alert">
+        <h4>Se encontraron los siguientes problemas durante la importación:</h4>
+        <ul>
+            @foreach (var error in ViewBag.ErrorLog)
+            {
+                <li>@error</li>
+            }
+        </ul>
+    </div>
+}
+else
+{
+    <div class="alert alert-success" role="alert">
+        ¡Importación completada exitosamente! No se encontraron problemas.
+    </div>
+}
+
+<div>
+    <a asp-controller="CrudEmpleoyer" asp-action="Index" class="btn btn-primary">Ver Empleados</a>
+    <a asp-action="Index" class="btn btn-secondary">Volver a Importar</a>
+</div>

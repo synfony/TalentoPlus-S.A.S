@@ -1,0 +1,86 @@
+@model TalentoAdmin.Web.Models.Employee
+
+@{
+    ViewData["Title"] = "Detalles del Empleado";
+    Layout = "_AdminLayout";
+}
+
+<h1>Detalles del Empleado</h1>
+
+<div>
+    <h4>Empleado</h4>
+    <hr />
+    <dl class="row">
+        <dt class = "col-sm-2">
+            Nombres
+        </dt>
+        <dd class = "col-sm-10">
+            @Html.DisplayFor(model => model.FirstName)
+        </dd>
+        <dt class = "col-sm-2">
+            Apellidos
+        </dt>
+        <dd class = "col-sm-10">
+            @Html.DisplayFor(model => model.LastName)
+        </dd>
+        <dt class = "col-sm-2">
+            Documento de Identidad
+        </dt>
+        <dd class = "col-sm-10">
+            @Html.DisplayFor(model => model.DocumentId)
+        </dd>
+        <dt class = "col-sm-2">
+            Dirección
+        </dt>
+        <dd class = "col-sm-10">
+            @Html.DisplayFor(model => model.Address)
+        </dd>
+        <dt class = "col-sm-2">
+            Teléfono
+        </dt>
+        <dd class = "col-sm-10">
+            @Html.DisplayFor(model => model.PhoneNumber)
+        </dd>
+        <dt class = "col-sm-2">
+            Salario
+        </dt>
+        <dd class = "col-sm-10">
+            @Html.DisplayFor(model => model.Salary)
+        </dd>
+        <dt class = "col-sm-2">
+            Fecha de Contratación
+        </dt>
+        <dd class = "col-sm-10">
+            @Model.HireDate.ToString("dd/MM/yyyy")
+        </dd>
+        <dt class = "col-sm-2">
+            Estado
+        </dt>
+        <dd class = "col-sm-10">
+            @Html.DisplayFor(model => model.Status)
+        </dd>
+        <dt class = "col-sm-2">
+            Nivel Educativo
+        </dt>
+        <dd class = "col-sm-10">
+            @Html.DisplayFor(model => model.EducationLevel)
+        </dd>
+        <dt class = "col-sm-2">
+            Perfil Profesional
+        </dt>
+        <dd class = "col-sm-10">
+            @Html.DisplayFor(model => model.Profile)
+        </dd>
+        <dt class = "col-sm-2">
+            Departamento
+        </dt>
+        <dd class = "col-sm-10">
+            @(Model.Department?.Name ?? "N/A")
+        </dd>
+    </dl>
+</div>
+<div class="mt-3">
+    <a asp-action="Edit" asp-route-id="@Model.Id" class="btn btn-warning">Editar</a> |
+    <a asp-action="GenerateCvAsPdf" asp-controller="Export" asp-route-id="@Model.Id" class="btn btn-info">Generar CV en PDF</a> |
+    <a asp-action="Index" class="btn btn-secondary">Volver a la Lista</a>
+</div>

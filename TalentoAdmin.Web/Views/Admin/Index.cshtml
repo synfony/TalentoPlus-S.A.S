@@ -1,0 +1,38 @@
+@model DashboardViewModel
+@{
+    ViewData["Title"] = "Dashboard";
+    Layout = "_AdminLayout";
+}
+
+<div class="d-flex justify-content-between align-items-center mt-4">
+    <h1 class="m-0">Dashboard</h1>
+    <a asp-controller="Import" asp-action="Index" class="btn btn-primary">Importar Empleados</a>
+</div>
+<p class="lead mt-2">Métricas clave del sistema de RRHH.</p>
+
+<div class="row mt-4">
+    <div class="col-md-4">
+        <div class="card text-white bg-primary mb-3">
+            <div class="card-header">Total de Empleados</div>
+            <div class="card-body">
+                <h5 class="card-title">@Model.TotalEmployees</h5>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-4">
+        <div class="card text-white bg-warning mb-3">
+            <div class="card-header">Empleados en Vacaciones</div>
+            <div class="card-body">
+                <h5 class="card-title">@Model.EmployeesOnVacation</h5>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-4">
+        <div class="card text-white bg-success mb-3">
+            <div class="card-header">Empleados Activos</div>
+            <div class="card-body">
+                <h5 class="card-title">@Model.ActiveEmployees</h5>
+            </div>
+        </div>
+    </div>
+</div>

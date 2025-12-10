@@ -1,0 +1,60 @@
+@model IEnumerable<TalentoAdmin.Web.Models.Employee>
+
+@{
+    ViewData["Title"] = "Empleados";
+    Layout = "_AdminLayout";
+}
+
+<h1>Gestión de Empleados</h1>
+
+<p>
+    <a asp-action="Create" class="btn btn-primary">Crear Nuevo Empleado</a>
+</p>
+<table class="table table-striped">
+    <thead>
+        <tr>
+            <th>
+                Nombres
+            </th>
+            <th>
+                Apellidos
+            </th>
+            <th>
+                Salario
+            </th>
+            <th>
+                Fecha de Contratación
+            </th>
+            <th>
+                Departamento
+            </th>
+            <th>Acciones</th>
+        </tr>
+    </thead>
+    <tbody>
+@foreach (var item in Model) {
+        <tr>
+            <td>
+                @Html.DisplayFor(modelItem => item.FirstName)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.LastName)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.Salary)
+            </td>
+            <td>
+                @item.HireDate.ToString("dd/MM/yyyy")
+            </td>
+            <td>
+                @(item.Department?.Name ?? "N/A")
+            </td>
+            <td>
+                <a asp-action="Edit" asp-route-id="@item.Id" class="btn btn-sm btn-warning">Editar</a> |
+                <a asp-action="Details" asp-route-id="@item.Id" class="btn btn-sm btn-info">Detalles</a> |
+                <a asp-action="Delete" asp-route-id="@item.Id" class="btn btn-sm btn-danger">Eliminar</a>
+            </td>
+        </tr>
+}
+    </tbody>
+</table>

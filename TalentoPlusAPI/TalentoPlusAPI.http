@@ -1,0 +1,6 @@
+@TalentoPlusAPI_HostAddress = http://localhost:5016
+
+GET {{TalentoPlusAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

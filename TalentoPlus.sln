@@ -1,0 +1,22 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TalentoAdmin.Web", "TalentoAdmin.Web\TalentoAdmin.Web.csproj", "{A7B3E8B4-339F-4A8B-A36E-1629E72A4B63}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TalentoPlusAPI", "TalentoPlusAPI\TalentoPlusAPI.csproj", "{2712E8E4-3F35-40BB-80AE-074D5A9948E4}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{A7B3E8B4-339F-4A8B-A36E-1629E72A4B63}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A7B3E8B4-339F-4A8B-A36E-1629E72A4B63}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A7B3E8B4-339F-4A8B-A36E-1629E72A4B63}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A7B3E8B4-339F-4A8B-A36E-1629E72A4B63}.Release|Any CPU.Build.0 = Release|Any CPU
+		{2712E8E4-3F35-40BB-80AE-074D5A9948E4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2712E8E4-3F35-40BB-80AE-074D5A9948E4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2712E8E4-3F35-40BB-80AE-074D5A9948E4}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2712E8E4-3F35-40BB-80AE-074D5A9948E4}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
